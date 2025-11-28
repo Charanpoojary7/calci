@@ -1,0 +1,47 @@
+
+ .main {
+  width: 30%;
+  margin-left: 30%;
+  margin-top: 10%;
+  border-radius: 40px;
+  justify-content: center; 
+  text-align: center;
+  background-color: black;
+  height:60vh;
+   font-family: 'russo one',sans-serif;
+   
+
+
+  
+  
+}
+.inp {
+  width: 90%;
+  height: 10vh;
+  padding: 20px;
+  font-size: 24px;
+  text-align: center;
+  border-radius: 20px;
+}
+button {
+  width: 90px;
+  height: 50px;
+  margin: 5px;
+  font-size: 28px;
+  border-radius: 50px;
+  border: white;
+ 
+justify-content: space-around
+}
+
+
+.one,.two,.three,.four,.eight,.twelve,.sixteen,.nineteen{
+
+    background-color: orange;
+}
+body{
+  background-color: orange;
+}
+button:hover{
+  background-color: red;
+}
